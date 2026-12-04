@@ -1,109 +1,47 @@
-```
- ________  ___     ___    ___ _______   ___       ________  ________  ________ ________     
-|\   __  \|\  \   |\  \  /  /|\  ___ \ |\  \     |\   __  \|\   __  \|\   __  \\_____  \    
-\ \  \|\  \ \  \  \ \  \/  / | \   __/|\ \  \    \ \  \|\ /\ \  \|\  \ \  \|\  \|___/  /|   
- \ \   ____\ \  \  \ \    / / \ \  \_|/_\ \  \    \ \   __  \ \   __  \ \   _  _\  /  / /   
-  \ \  \___|\ \  \  /     \/   \ \  \_|\ \ \  \____\ \  \|\  \ \  \ \  \ \  \\  \|/  /_/__  
-   \ \__\    \ \__\/  /\   \    \ \_______\ \_______\ \_______\ \__\ \__\ \__\\ _\\________\
-    \|__|     \|__/__/ /\ __\    \|_______|\|_______|\|_______|\|__|\|__|\|__|\|__\|_______|
-                  |__|/ \|__|                                                               
-                                                                                            
-                                                                                            
-```
 
-<div align="center">
+# hey, i'm pixelbarz :P
 
-**[ BARZ · FRONT-END · BRASIL ]**
+> Developer, student and technology enthusiast.
 
-</div>
+I'm a front-end developer from Brazil, currently exploring back-end development and software engineering. :D
 
----
+I enjoy building interfaces, experimenting with technology and understanding how things work from behind.
 
-```
-> whoami
-```
+You'll prolly see A LOT of content related to games or my nerdy stuff :3 
 
-Estudante de front-end que faz sites mais bonitos do que precisa. Foco em UI limpa,
-animações que têm propósito e código que alguém consegue ler depois.
+I do a LOT of changes on my websites time to time, I can't let them be lol (I have adhd btw)
 
-Nas horas vagas provavelmente estou jogando Persona ou revendo Evangelion pela enésima
-vez, e às vezes as duas coisas acabam vazando pro CSS.
+## Tech stack
 
----
+### Languages
 
-```
-> cat stack.json
-```
+![Languages](https://skillicons.dev/icons?i=html,css,js,ts,py&theme=dark)
 
-**CORE**
+### Tools & technologies
 
-![HTML5](https://img.shields.io/badge/HTML5-050A14?style=flat-square&logo=html5&logoColor=00BBFA)
-![CSS3](https://img.shields.io/badge/CSS3-050A14?style=flat-square&logo=css3&logoColor=00BBFA)
-![JavaScript](https://img.shields.io/badge/JavaScript-050A14?style=flat-square&logo=javascript&logoColor=00BBFA)
-![TypeScript](https://img.shields.io/badge/TypeScript-050A14?style=flat-square&logo=typescript&logoColor=00BBFA)
-![Python](https://img.shields.io/badge/Python-050A14?style=flat-square&logo=python&logoColor=00BBFA)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,nodejs,sqlite,figma&theme=dark)
 
-**UI / DESIGN**
+## Selected projects
 
-![Figma](https://img.shields.io/badge/Figma-050A14?style=flat-square&logo=figma&logoColor=00BBFA)
-![CSS Variables](https://img.shields.io/badge/CSS_Variables-050A14?style=flat-square&logo=css3&logoColor=00BBFA)
-![Responsive Design](https://img.shields.io/badge/Responsive_Design-050A14?style=flat-square&logo=googlechrome&logoColor=00BBFA)
+| Project | Description |
+| :--- | :--- |
+| [Portfolio](https://pixelbarz.cc) | My personal website and portfolio. |
+| [StudyOS](https://github.com/pixelbarz/studyos) | An offline-first study planner. |
+| [TeemoBOT](https://github.com/pixelbarz/TeemoBOTSITE) | A website for my Discord bot. |
+| [Casa Trigo Zero](https://github.com/pixelbarz/casatrigozero) | A commercial landing page. |
 
-**FERRAMENTAS**
+## GitHub statistics
 
-![Git](https://img.shields.io/badge/Git-050A14?style=flat-square&logo=git&logoColor=00BBFA)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-050A14?style=flat-square&logo=github&logoColor=00BBFA)
-![VS Code](https://img.shields.io/badge/VS_Code-050A14?style=flat-square&logo=visualstudiocode&logoColor=00BBFA)
-![Linux](https://img.shields.io/badge/Linux-050A14?style=flat-square&logo=linux&logoColor=00BBFA)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pixelbarz&show_icons=true&theme=github_dark&hide_border=true)
 
-**APRENDENDO**
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pixelbarz&layout=compact&theme=github_dark&hide_border=true)
 
-![React](https://img.shields.io/badge/React-050A14?style=flat-square&logo=react&logoColor=00BBFA)
-![Vite](https://img.shields.io/badge/Vite-050A14?style=flat-square&logo=vite&logoColor=00BBFA)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-050A14?style=flat-square&logo=tailwindcss&logoColor=00BBFA)
+## Find me
+
+[Website](https://pixelbarz.cc) ·
+[GitHub](https://github.com/pixelbarz) ·
+[Twitch](https://twitch.tv/pixelbarz)
 
 ---
 
-```
-> ls projetos/
-```
-
-| REPOSITÓRIO | DESCRIÇÃO | STATUS |
-|---|---|---|
-| [portifolio](https://github.com/pixelbarz/portifolio) | Site pessoal com visual inspirado em UIs de jogos japoneses | `LIVE` |
-| [TeemoBOT](https://github.com/pixelbarz/TeemoBOTSITE) | Site oficial do bot: economia, recompensas, moderação e um manual completo de comandos. | `LIVE` |
-| [studyos](https://github.com/pixelbarz/studyos) | Planner de estudos offline-first, PWA com IndexedDB | `LIVE` |
-| [casatrigozero](https://github.com/pixelbarz/casatrigozero) | Landing page para cliente real | `LIVE` |
-| [linksdobarz](https://github.com/pixelbarz/linksdobarz) | Página de links centralizada | `LIVE` |
-
----
-
-```
-> cat stats.log
-```
-
-<div align="center">
- 
-![Github stats](https://github-stats-extended.vercel.app/api?username=pixelbarz&rank_icon=github&custom_title=Meus%20status&show_icons=true&include_all_commits=true&theme=algolia)
-
-</div>
-
----
-
-```
-> cat contato.txt
-```
-
-[![Portfolio](https://img.shields.io/badge/pixelbarz.cc-050A14?style=flat-square&logo=firefox&logoColor=00BBFA)](https://pixelbarz.cc)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-050A14?style=flat-square&logo=linkedin&logoColor=00BBFA)](https://www.linkedin.com/in/josé-braz-9842023a8/)
-[![Links](https://img.shields.io/badge/Todos_os_links-050A14?style=flat-square&logo=linktree&logoColor=00BBFA)](https://pixelbarz.github.io/linksdobarz/)
-
----
-
-<div align="center">
-
-```
-[ SYSTEM ONLINE · BRASIL · 2026 ]
-```
-
-</div>
+<sub>NewJeans never die!! <3 </sub>
