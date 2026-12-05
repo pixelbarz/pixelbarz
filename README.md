@@ -23,7 +23,8 @@ I do a LOT of changes on my websites time to time, I can't let them be lol (I ha
 
 | Project | Description |
 | :--- | :--- |
-| [Portfolio](https://pixelbarz.cc) | My personal website and portfolio. |
+| [My Links](https://pixelbarz.cc) | My personal website and links. |
+| [Portfolio](https://github.com/pixelbarz/portifolio) | My personal website and portfolio. |
 | [StudyOS](https://github.com/pixelbarz/studyos) | An offline-first study planner. |
 | [TeemoBOT](https://github.com/pixelbarz/TeemoBOTSITE) | A website for my Discord bot. |
 | [Casa Trigo Zero](https://github.com/pixelbarz/casatrigozero) | A commercial landing page. |
