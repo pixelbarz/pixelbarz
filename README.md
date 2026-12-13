@@ -13,7 +13,7 @@ I do a LOT of changes on my websites time to time, I can't let them be lol (I ha
 
 ### Languages
 
-![Languages](https://skillicons.dev/icons?i=ts,js,py,vite,tailwind&theme=dark)
+![Languages](https://skillicons.dev/icons?i=ts,js,py,react,vite,tailwind&theme=dark)
 
 ### Tools & technologies
 
