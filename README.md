@@ -3,7 +3,7 @@
 
 > Developer, student and technology enthusiast.
 
-I'm a front-end developer from Brazil, currently exploring back-end development and software engineering. :D
+I'm a junior full-stack developer from Brazil and obsessed with games :D
 
 I enjoy building interfaces, experimenting with technology and understanding how things work from behind.
 
